@@ -36,7 +36,7 @@ Anyone who has followed my tutorial on "How to build GTP from scratch" now has a
 The architecture of LLama-2 is shown below:
 ## LLaMA 2 Architecture
 
-![LLaMA 2 Architecture](images/llama_arch.png)
+![LLaMA 2 Architecture](images/imag.jpeg)
 
 
 The Llama-2 architecture consists of several major components:
@@ -50,7 +50,7 @@ The Llama-2 architecture consists of several major components:
 7. Linear Output Layer
 8. Residual Connections (represented by the plus signs)
 9. Embedding Layers (Token Embeddings and RoPE)
-10. Dropout
+
 
 We will implement these components one after another, starting with Rotary Position Embedding(RoPE).
 
