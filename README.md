@@ -16,7 +16,7 @@ Anyone who has followed my tutorial on "How to build GTP from scratch" now has a
 The architecture of LLama-2 is shown below:
 ## LLaMA 2 Architecture
 
-![LLaMA 2 Architecture](images/llama2-architecture.png)
+![LLaMA 2 Architecture](images/llama_arch.png)
 
 
 The Llama-2 architecture consists of several major components:
