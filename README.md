@@ -1,6 +1,28 @@
 # Build LLAMA-2 from Scratch
 
 
+## Table of Contents
+
+1. [Introduction](#1-introduction)
+2. [Understanding the LLaMA-2 Architecture](#llama-2-architecture)
+3. [Model Configuration](#model-configuration)
+4. [Rotary Positional Embeddings (RoPE)](#rope)
+5. [Masked Multi-Head Attention](#masked-multi-head-attention)
+   - [Scaled Dot-Product Attention](#scaled-dot-product-attention)
+6. [Root Mean Square Layer Normalization (RMSNorm)](#root-mean-square-layer-normalizationrmsnorm)
+7. [SiLU Activation Function](#silu-activation-layer)
+8. [Transformer Block](#transformer-block)
+9. [Feed-Forward Network (SwiGLU)](#feed-forward-network)
+10. [Linear Output Layer](#linear-output-layer)
+11. [Residual Connections](#residual-connections)
+12. [Token Embeddings](#token-embeddings)
+13. [Assembling the Complete LLaMA-2 Model](#assembling-the-llama-2)
+14. [Data Tokenization](#data-tokenization)
+   - [SentencePiece Tokenizer Implementation](#data-tokenization)
+
+
+
+
 # 1. Introduction
 
 # STAGE I
