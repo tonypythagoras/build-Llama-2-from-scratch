@@ -31,7 +31,7 @@ LLama-2 is a family of Large Language models (LLMs) developed by Meta and releas
 
 It is a GPT-like, and of course a Transformer-based Language model trained to understand and generate language.
 
-Anyone who has followed my tutorial on "How to build GTP from scratch" now has a general understanding of GPT-like models and architectures which includes Llama-2.
+Anyone who has followed my tutorial on "How to build GPT from scratch" now has a general understanding of GPT-like models and architectures which includes Llama-2.
 
 The architecture of LLama-2 is shown below:
 ## LLaMA 2 Architecture
