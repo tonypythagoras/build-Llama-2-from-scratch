@@ -25,8 +25,6 @@
 
 # 1. Introduction
 
-# STAGE I
-
 # CODING THE Llama-2 ARCHITECTURE
 
 LLama-2 is a family of Large Language models (LLMs) developed by Meta and released in July 2023.
